@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.png
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+.DS_Store
+Thumbs.db
